@@ -1,0 +1,44 @@
+# Elderly Telephone App
+
+An Android application designed to assist elderly users in making phone calls, sending SMS messages, and accessing emergency services with a simple and intuitive interface.
+
+---
+
+## 📖 Overview
+
+The Elderly Telephone App provides a user-friendly interface tailored for seniors, featuring large buttons, voice prompts, and quick access to essential communication tools. It aims to enhance accessibility and safety for elderly individuals using smartphones.
+
+---
+
+## ✨ Features
+
+- Large, easy-to-read buttons for calling and texting
+- Emergency contact quick dial
+- Location sharing for emergencies
+- SMS templates for common messages
+- Calendar reminders for appointments
+- Voice assistance and prompts
+- Customizable contact list
+
+---
+
+## 🛠️ Technologies Used
+
+- **Java** – Core programming language
+- **Android SDK** – For building the app
+- **XML** – For designing UI layouts
+- **Google Play Services** – For location and calendar integration
+
+---
+
+## 🔐 Permissions Required
+
+To function properly, the app requests the following permissions:
+
+```xml
+<uses-permission android:name="android.permission.CALL_PHONE" />
+<uses-permission android:name="android.permission.SEND_SMS" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+<uses-permission android:name="android.permission.READ_CONTACTS" />
+<uses-permission android:name="android.permission.WRITE_CALENDAR" />
+<uses-permission android:name="android.permission.READ_CALENDAR" />
